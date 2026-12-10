@@ -95,6 +95,7 @@ if [[ -n "$MEDIA_BUCKET" ]]; then
 
     if [[ "$mounted" == "true" ]]; then
       log "mount-s3 mount successful and verified on /mnt/paperless-media."
+      rm -f /mnt/paperless-media/__paperless_write_test_* 2>/dev/null || true
     else
       log "Error: Failed to mount /mnt/paperless-media via mount-s3 after 3 attempts."
       exit 1

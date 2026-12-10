@@ -166,6 +166,9 @@ while true; do
     log "Stopping Paperless-NGX and Redis containers..."
     docker compose -f "$COMPOSE_FILE" stop -t 60 || true
 
+    # Remove any leftover Paperless write-test probe files before unmounting S3
+    rm -f /mnt/paperless-media/__paperless_write_test_* 2>/dev/null || true
+
     # Step 5: Flush and unmount media storage cleanly
     log "Unmounting media storage mount..."
     fusermount -u -z /mnt/paperless-media 2>/dev/null || umount -l /mnt/paperless-media 2>/dev/null || true
