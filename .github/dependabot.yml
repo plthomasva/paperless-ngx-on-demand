@@ -4,13 +4,22 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
+    # Soak period: let the ecosystem shake out bad releases first.
+    # Security updates bypass cooldown.
+    cooldown:
+      default-days: 3
+      semver-minor-days: 7
+      semver-major-days: 14
+    # Groups split by risk so the auto-merge gate stays simple:
+    # dev minor+patch and production patch auto-merge; production
+    # minors and all majors arrive individually for human review.
     groups:
-      minor-and-patch:
-        patterns:
-          - '*'
-        update-types:
-          - 'minor'
-          - 'patch'
+      dev-dependencies:
+        dependency-type: 'development'
+        update-types: ['minor', 'patch']
+      production-patches:
+        dependency-type: 'production'
+        update-types: ['patch']
     # Pin vitest semver-major until @stryker-mutator/vitest-runner supports Vitest 5+
     ignore:
       - dependency-name: 'vitest'
@@ -22,3 +31,8 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
+    cooldown:
+      default-days: 3
+    groups:
+      actions-minor-and-patch:
+        update-types: ['minor', 'patch']
