@@ -12,31 +12,39 @@ const { mockEc2Send, mockKvsSend } = vi.hoisted(() => {
 
 vi.mock('@aws-sdk/client-ec2', () => {
   return {
-    EC2Client: vi.fn().mockImplementation(() => ({
-      send: mockEc2Send,
-    })),
-    DescribeInstancesCommand: vi
-      .fn()
-      .mockImplementation((input) => ({ input, _type: 'DescribeInstances' })),
-    StartInstancesCommand: vi
-      .fn()
-      .mockImplementation((input) => ({ input, _type: 'StartInstances' })),
-    RebootInstancesCommand: vi
-      .fn()
-      .mockImplementation((input) => ({ input, _type: 'RebootInstances' })),
+    EC2Client: vi.fn().mockImplementation(function () {
+      return {
+        send: mockEc2Send,
+      };
+    }),
+    DescribeInstancesCommand: vi.fn().mockImplementation(function (input: unknown) {
+      return { input, _type: 'DescribeInstances' };
+    }),
+    StartInstancesCommand: vi.fn().mockImplementation(function (input: unknown) {
+      return { input, _type: 'StartInstances' };
+    }),
+    RebootInstancesCommand: vi.fn().mockImplementation(function (input: unknown) {
+      return { input, _type: 'RebootInstances' };
+    }),
   };
 });
 
 vi.mock('@aws-sdk/client-cloudfront-keyvaluestore', () => {
   return {
-    CloudFrontKeyValueStoreClient: vi.fn().mockImplementation(() => ({
-      send: mockKvsSend,
-    })),
-    DescribeKeyValueStoreCommand: vi
-      .fn()
-      .mockImplementation((input) => ({ input, _type: 'DescribeKvs' })),
-    PutKeyCommand: vi.fn().mockImplementation((input) => ({ input, _type: 'PutKey' })),
-    GetKeyCommand: vi.fn().mockImplementation((input) => ({ input, _type: 'GetKey' })),
+    CloudFrontKeyValueStoreClient: vi.fn().mockImplementation(function () {
+      return {
+        send: mockKvsSend,
+      };
+    }),
+    DescribeKeyValueStoreCommand: vi.fn().mockImplementation(function (input: unknown) {
+      return { input, _type: 'DescribeKvs' };
+    }),
+    PutKeyCommand: vi.fn().mockImplementation(function (input: unknown) {
+      return { input, _type: 'PutKey' };
+    }),
+    GetKeyCommand: vi.fn().mockImplementation(function (input: unknown) {
+      return { input, _type: 'GetKey' };
+    }),
   };
 });
 
