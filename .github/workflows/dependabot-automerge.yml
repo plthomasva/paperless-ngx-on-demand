@@ -64,8 +64,8 @@ jobs:
               deps = []
 
           def dep_eligible(dep):
-              ut = dep.get("update-type", "")
-              dt = dep.get("dependency-type", "")
+              ut = dep.get("updateType") or dep.get("update-type", "")
+              dt = dep.get("dependencyType") or dep.get("dependency-type", "")
               if ut == "version-update:semver-patch":
                   return True
               if ut == "version-update:semver-minor" and (
@@ -77,7 +77,8 @@ jobs:
           if deps:
               eligible = all(dep_eligible(d) for d in deps)
               touches_production = any(
-                  "production" in d.get("dependency-type", "") for d in deps
+                  "production" in (d.get("dependencyType") or d.get("dependency-type", ""))
+                  for d in deps
               )
           else:
               eligible = update_type == "version-update:semver-patch" or (
@@ -91,7 +92,7 @@ jobs:
               eligible = False
 
           subject = ""
-          if eligible and touches_production and ecosystem == "npm":
+          if eligible and touches_production and ecosystem in ("npm", "npm_and_yarn"):
               # Seed a patch release via release-please.
               subject = re.sub(r"^(chore|build)\(deps[^)]*\):", "fix(deps):", title)
               if subject == title:
@@ -130,14 +131,15 @@ jobs:
           REASON: ${{ steps.policy.outputs.reason }}
         run: |
           gh label create needs-human-review \
+            -R "${{ github.repository }}" \
             --description "Excluded from Dependabot auto-merge policy; needs human review" \
             --color D93F0B --force
-          gh pr edit "$PR_NUMBER" --add-label needs-human-review
+          gh pr edit "$PR_NUMBER" -R "${{ github.repository }}" --add-label needs-human-review
           marker="<!-- dependabot-policy-exclusion -->"
           existing=$(gh api "repos/${{ github.repository }}/issues/$PR_NUMBER/comments" \
             --jq "[.[] | select(.body | contains(\"$marker\"))] | length")
           if [ "$existing" = "0" ]; then
-            gh pr comment "$PR_NUMBER" --body "$marker
+            gh pr comment "$PR_NUMBER" -R "${{ github.repository }}" --body "$marker
           **Excluded from auto-merge by policy** ($REASON).
 
           Auto-merge covers patch updates, development-dependency minors, and GitHub Actions minors once required checks pass. Production minors, all majors, and Docker image bumps wait for human review. The daily Dependabot watchdog tracks this PR in its tracking issue until it is merged or closed."
