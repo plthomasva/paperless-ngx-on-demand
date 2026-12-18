@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.2.6](https://github.com/plthomasva/paperless-ngx-on-demand/compare/paperless-ngx-on-demand-v1.2.5...paperless-ngx-on-demand-v1.2.6) (2026-12-18)
+
+
+### Bug Fixes
+
+* clean up leftover Paperless write-test probes on boot and shutdown ([#41](https://github.com/plthomasva/paperless-ngx-on-demand/issues/41)) ([643b1c3](https://github.com/plthomasva/paperless-ngx-on-demand/commit/643b1c37bbe23707185d4047b5b8caf5629e91d1))
+* **deps-dev:** bump the dev-dependencies group across 1 directory with 8 updates ([#46](https://github.com/plthomasva/paperless-ngx-on-demand/issues/46)) ([ded826b](https://github.com/plthomasva/paperless-ngx-on-demand/commit/ded826b3880aab354aafdc4f1b6477b23243654c))
+* **deps:** bump @aws-sdk/client-cloudfront-keyvaluestore from 3.1171.0 to 3.1188.0 ([0ff0012](https://github.com/plthomasva/paperless-ngx-on-demand/commit/0ff001261022d02d558aadbcc6b4c17a72da5e86))
+* **deps:** bump @aws-sdk/client-ec2 from 3.1171.0 to 3.1189.0 ([f3635da](https://github.com/plthomasva/paperless-ngx-on-demand/commit/f3635da10c10d2ee49ef4d46d9f8484c7436fb78))
+* **deps:** bump @aws-sdk/client-iam from 3.1171.0 to 3.1189.0 ([bfda7d0](https://github.com/plthomasva/paperless-ngx-on-demand/commit/bfda7d007e100bf6e48bee3a76c1a2b8af0d9ea7))
+* **deps:** bump @aws-sdk/client-s3 from 3.1171.0 to 3.1188.0 ([3bf71c8](https://github.com/plthomasva/paperless-ngx-on-demand/commit/3bf71c8e6de994d3a8860be02792445a1b2f8f8c))
+* **deps:** bump @aws-sdk/client-sts from 3.1171.0 to 3.1189.0 ([7537f6a](https://github.com/plthomasva/paperless-ngx-on-demand/commit/7537f6ad55f42996c82495915f569b23662464df))
+* **deps:** bump semver from 7.8.5 to 7.8.6 in /docs ([#52](https://github.com/plthomasva/paperless-ngx-on-demand/issues/52)) ([3ce14fb](https://github.com/plthomasva/paperless-ngx-on-demand/commit/3ce14fbac6877c7f8950494b10921181772abfe4))
+* **deps:** bump vite from 8.3.3 to 8.4.4 in /docs ([#53](https://github.com/plthomasva/paperless-ngx-on-demand/issues/53)) ([42f38b4](https://github.com/plthomasva/paperless-ngx-on-demand/commit/42f38b4fac6c86640e001ad928b568d46b7cf84e))
+* **deps:** run npm audit fix for lockfile vulnerabilities ([#59](https://github.com/plthomasva/paperless-ngx-on-demand/issues/59)) ([3c60725](https://github.com/plthomasva/paperless-ngx-on-demand/commit/3c607258f1dc3e221b57bcaac4468a06e5b747e0))
+
 ## [1.2.5](https://github.com/plthomasva/paperless-ngx-on-demand/compare/paperless-ngx-on-demand-v1.2.4...paperless-ngx-on-demand-v1.2.5) (2026-11-19)
 
 
