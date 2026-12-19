@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.2.7](https://github.com/plthomasva/paperless-ngx-on-demand/compare/paperless-ngx-on-demand-v1.2.6...paperless-ngx-on-demand-v1.2.7) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump eslint ([#68](https://github.com/plthomasva/paperless-ngx-on-demand/issues/68)) ([cabd6a5](https://github.com/plthomasva/paperless-ngx-on-demand/commit/cabd6a502cf4c2e426451fb946e67ec8faacce60))
+* **deps:** bump @aws-sdk/client-cloudfront-keyvaluestore ([#70](https://github.com/plthomasva/paperless-ngx-on-demand/issues/70)) ([70bea36](https://github.com/plthomasva/paperless-ngx-on-demand/commit/70bea3673feb326e9c05cee49dcf03a206a6e914))
+* **deps:** bump @aws-sdk/client-s3 from 3.1188.0 to 3.1189.0 ([#69](https://github.com/plthomasva/paperless-ngx-on-demand/issues/69)) ([7d66c40](https://github.com/plthomasva/paperless-ngx-on-demand/commit/7d66c40347249a02da0ccc630902319bbf2ee9ed))
+
 ## [1.2.6](https://github.com/plthomasva/paperless-ngx-on-demand/compare/paperless-ngx-on-demand-v1.2.5...paperless-ngx-on-demand-v1.2.6) (2026-12-18)
 
 
