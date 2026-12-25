@@ -39,7 +39,7 @@
   "author": "Peter L. Thomas",
   "license": "CC-BY-NC-4.0",
   "dependencies": {
-    "@aws-sdk/client-cloudfront-keyvaluestore": "^3.1189.0",
+    "@aws-sdk/client-cloudfront-keyvaluestore": "^3.1194.0",
     "@aws-sdk/client-ec2": "^3.1189.0",
     "@aws-sdk/client-iam": "^3.1189.0",
     "@aws-sdk/client-s3": "^3.1189.0",
