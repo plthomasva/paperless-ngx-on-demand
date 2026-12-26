@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.2.8](https://github.com/plthomasva/paperless-ngx-on-demand/compare/paperless-ngx-on-demand-v1.2.7...paperless-ngx-on-demand-v1.2.8) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump the dev-dependencies group with 5 updates ([#78](https://github.com/plthomasva/paperless-ngx-on-demand/issues/78)) ([fd80dde](https://github.com/plthomasva/paperless-ngx-on-demand/commit/fd80dde970980182c586c388ced4a3fec5ded367))
+* **deps:** bump @aws-sdk/client-cloudfront-keyvaluestore ([#81](https://github.com/plthomasva/paperless-ngx-on-demand/issues/81)) ([fd5444f](https://github.com/plthomasva/paperless-ngx-on-demand/commit/fd5444fd72cf34c36b5dff43df785526a3540c09))
+* **deps:** bump @aws-sdk/client-ec2 from 3.1189.0 to 3.1194.0 ([#82](https://github.com/plthomasva/paperless-ngx-on-demand/issues/82)) ([5355b7f](https://github.com/plthomasva/paperless-ngx-on-demand/commit/5355b7f13c327af022125c6ec70db0a8dbb8ff2f))
+* **deps:** bump @aws-sdk/client-iam from 3.1189.0 to 3.1194.0 ([#79](https://github.com/plthomasva/paperless-ngx-on-demand/issues/79)) ([322837a](https://github.com/plthomasva/paperless-ngx-on-demand/commit/322837aa575b6206eb31bb1b76c35c712a1d75e0))
+* **deps:** bump @aws-sdk/client-s3 from 3.1189.0 to 3.1194.0 ([#80](https://github.com/plthomasva/paperless-ngx-on-demand/issues/80)) ([7f1ec82](https://github.com/plthomasva/paperless-ngx-on-demand/commit/7f1ec82aa49a6ef7b82075f448cf2ac0d8bbad90))
+* **deps:** bump @aws-sdk/client-sts from 3.1189.0 to 3.1194.0 ([#84](https://github.com/plthomasva/paperless-ngx-on-demand/issues/84)) ([b7a3553](https://github.com/plthomasva/paperless-ngx-on-demand/commit/b7a3553e12f48a60741a012852e68328fea4ca0f))
+* **deps:** bump parse5, hast-util-from-html and hast-util-raw in /docs ([#73](https://github.com/plthomasva/paperless-ngx-on-demand/issues/73)) ([8c4352e](https://github.com/plthomasva/paperless-ngx-on-demand/commit/8c4352e3ab69a76990f98cb67d4a157cdc9a9b95))
+* **deps:** bump postcss-selector-parser from 7.1.7 to 7.2.1 in /docs ([#76](https://github.com/plthomasva/paperless-ngx-on-demand/issues/76)) ([2cec35f](https://github.com/plthomasva/paperless-ngx-on-demand/commit/2cec35fbff5ac4f0f05e9da9881ba1e9c5c21169))
+* **watchdog:** assign tracking issue via WATCHDOG_ASSIGNEE variable ([#77](https://github.com/plthomasva/paperless-ngx-on-demand/issues/77)) ([b1362f3](https://github.com/plthomasva/paperless-ngx-on-demand/commit/b1362f3b4f806a1d7a518559ab6e4440aaf11460))
+
 ## [1.2.7](https://github.com/plthomasva/paperless-ngx-on-demand/compare/paperless-ngx-on-demand-v1.2.6...paperless-ngx-on-demand-v1.2.7) (2026-12-19)
 
 
